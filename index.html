@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BERSERK</title>
+<link rel="icon" href="assets/cursors/behelit_scream.png">
+<link rel="stylesheet" href="lib/katex/katex.min.css">
+<link rel="stylesheet" href="css/hell.css">
+</head>
+<body class="carousel">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="rot" x="-5%" y="-15%" width="110%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="erode" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".06 .09" numOctaves="4" seed="13" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -11 6.9" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+</svg>
+
+<div id="stage">
+  <div id="card">
+    <div class="face front"><canvas id="hell" tabindex="0" role="img" aria-label="The Offering"></canvas><button id="name" class="gone"></button><div id="styx" aria-hidden="true"><canvas width="640" height="10"></canvas><div class="tear"><div class="egg2"><img src="assets/cursors/behelit.png" alt="" draggable="false"><img src="assets/cursors/behelit_scream.png" alt="" draggable="false"><b class="num"></b></div><span class="seekto"></span></div></div></div>
+    <div class="face back"><div id="abyss"></div></div>
+  </div>
+</div>
+
+<div id="behelit" aria-hidden="true"><img src="assets/cursors/behelit.png" alt=""><img src="assets/cursors/behelit_scream.png" alt=""></div>
+
+<div id="menu" role="dialog" aria-label="Options" hidden>
+  <button class="opt t" data-o="star">Starred</button>
+  <button class="opt l" data-o="hist">Histogram</button>
+  <button class="opt r" data-o="func">Function</button>
+  <div class="seek"><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="speak its name" aria-label="Search concepts"><ol id="hits"></ol></div>
+</div>
+
+<div id="maw" role="dialog" aria-label="Starred" hidden><canvas aria-hidden="true"></canvas><button class="hole" aria-label="Back to the image"></button></div>
+<section id="relic" role="dialog" aria-label="Starred" hidden></section>
+<div id="pop" role="dialog" aria-label="Detail" hidden><div class="pop-in"></div></div>
+<nav id="rail" aria-label="Sections" hidden></nav>
+<div id="rune" role="tooltip" hidden></div>
+<div id="codex" role="dialog" aria-label="Slides" hidden><div class="win"><div class="pane"><img alt=""></div><div class="ticks"></div><span class="whence"></span><span class="sl"></span></div></div>
+<svg id="ring" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26"/></svg>
+<canvas id="embers" aria-hidden="true"></canvas>
+<img id="blade" src="assets/cursors/sword.png" alt="" hidden>
+<div id="say" role="status" aria-live="polite"></div>
+
+<script src="lib/katex/katex.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/plot.js"></script>
+<script src="js/c1.js"></script>
+<script src="js/c2.js"></script>
+<script src="js/c3.js"></script>
+<script src="js/numericals.js"></script>
+<script src="js/exam.js"></script>
+<script src="js/mst.js"></script>
+<script src="js/answers.js"></script>
+<script src="js/more.js"></script>
+<script src="js/plain.js"></script>
+<script src="js/easy1.js"></script>
+<script src="js/easy2.js"></script>
+<script src="js/easy3.js"></script>
+<script src="js/easy4.js"></script>
+<script src="js/easy5.js"></script>
+<script src="js/order.js"></script>
+<script src="js/gloss.js"></script>
+<script src="js/slides.js"></script>
+<script src="js/hell.js"></script>
+<script src="frames/thumbs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
